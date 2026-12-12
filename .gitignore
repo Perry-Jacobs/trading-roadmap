@@ -1,0 +1,4 @@
+node_modules/
+*.log
+favicon-check.png
+dist/
